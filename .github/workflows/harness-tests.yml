@@ -42,7 +42,7 @@ jobs:
 
       - name: Set up Maven settings.xml
         if: env.IS_FORK_PR != 'true'
-        uses: liquibase/build-logic/.github/actions/setup-maven-settings@5ac918e7d6ab07f75e2a0a26261577f9c5df15d4 # main
+        uses: liquibase/build-logic/.github/actions/setup-maven-settings@dfbd0f0663d98e604b231663a934cf8e72b9c740 # main
         with:
           gpm-token: ${{ env.LIQUIBOT_PAT_GPM_ACCESS }}
 
